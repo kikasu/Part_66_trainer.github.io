@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head><script type='text/javascript' nonce='XU0/AIH6+LPHHA7zX+sbeg==' src='https://contribution.usercontent.google.com/kFHyQYfIXDbBqXj3XcN_1mpnxHMopeADvsvPe30333wYZu-bfLq8TqG27Nb8d5uYeI7H_OiVtSDBE2UXNqoUGgWARxSpYfnpGy9F40dO0jG9DlCrgFDH8TGtHH6I-ofnfQI3yu8-uC9E-fgq7oe_kqD5hwYMSIT5zAwDN3CiotGQR2doCOiI5yQDDYrBGfF74RZOpOJFWijRcLFoLcTRca6LSw2ttrgWv7gy2GRfEQQd6oFDTGVKXJ1zakANRJBaN9bkXSaui1vAcQKHtYLg95qJH3i5mgYeryN70MZlxLHR7g9R5JVuIkl3Fxw9EKR0MoTcLImYytDohhykhwNsqrpwccTpvikPsSXGcPM8Tmv1lwvEp72NxqHeNh6vuA-r5Wrqh--cmpFUMlzEcLYm8LgpKy2lECHMQzcaz9RMFvSrHfJOJmPkQ0muyhFkspYzXlWM_yKSQK5frOIiZyHhsr-4gNBt2hEkRypLfjiEKAai2zDMZiV9IpLpglHgfhLSQD8CUGaT536EwW90iYl3VrVfPyuZCnY62NA2PQA3AkLgw3csyygrZVQNucAffxc6Sazdeo6HuiTLviICRWItShip03ksRkjdeJK0bOLglpXUkh1UmxdoQXIYTU8TD4myBsTcxdvFT5CW2f_rSDm7g7HraDOqpSCegwzbVlNGEFEeB8Ik_rOjyraid6k9dTnZvvyoRzFlEN7t2v4TxQ'></script>
+<head><script type='text/javascript' nonce='oyrKsrFi1een6bc/ExZCAA==' src='https://contribution.usercontent.google.com/5sIf2b3-3B7zYNrnXl1Kd7dvcpmMSiBN9Vf1HoziSk6iGGqotyFntbfCqi2GrwLBmM3Ll0WfXhjMyEU-Qppl6DP0XK_tlRRTgBTayNK7vm-zitHyNavApKlcLHRfKaPcwMag7380p0PdtNYeemGVZ-pQPmlgfAWJ4_hd25nxbwJWRaEDJ7SLIRZ-bLcUrlmjzD0JnE5pclY7o-DtRjUpg2Nqzq0RWEYtyK64tWM_UVvjcX_tjHJzlLg3t3GUtMl3N1u62sctvwWFtc4P_id7dmccZVPOMEOobrs194o_SRQfCAdqujBhAc5Fsvnpy2ZtUYcLzgRUNivwXrwKCdQpXZvYebYQYhKfQj3K2SJIgAXvb-WMLp8ooVzPWgBFh5zkTNnphdxMiuHf1awUa02dKGI_xQ5pumo5FtCHCK1pBDjylKTEZxQmjqVVQSsdi6V-hvhM9p7oynxqWoXkyd3WcMe6LN4OJzQwKspWVWmQFLvZFITM1j0isJYUWnEkdSVduOnerYyntL3372rGkaVRQ6_GLTbwpfigTb5hCflpSjutQA8BMT7ZXjCPxwmlR6rzMEfIsi8zFjBACqKu-B6pww8JZWA9x6Tw6qPoa67Pbsr6P3R9OO5B8UOhArnK8baRR7ej6uoyb7QjCqNe9tVZiGRxM6fmjwCZABtwEZVi9DeffWCAYbZvXIntUIylOyn_wgQ9bn1kEDteuY6tQw'></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
   <meta name="theme-color" content="#0D3B66">
@@ -1881,7 +1881,7 @@
           </div>`;
       }
 
-      return `<div class="modal-backdrop" data-action="backdrop-close"><div class="modal" onclick="event.stopPropagation()">${inner}</div></div>`;
+      return `<div class="modal-backdrop" data-action="backdrop-close"><div class="modal">${inner}</div></div>`;
     }
 
     function renderLightbox() {
@@ -1944,7 +1944,8 @@
     }
 
     document.addEventListener('click', async (e) => {
-      const el = e.target.closest('[data-action]');
+      const targetEl = e.target instanceof Element ? e.target : e.target.parentElement;
+      const el = targetEl ? targetEl.closest('[data-action]') : null;
       if (!el) return;
       const action = el.dataset.action;
 
@@ -2133,8 +2134,10 @@
         if (state.lightbox) { state.lightbox.scale = 1; render(); }
       } else if (action === 'lb-close') {
         state.lightbox = null; render();
-      } else if (action === 'close-modal' || action === 'backdrop-close') {
+      } else if (action === 'close-modal') {
         state.modal = null; render();
+      } else if (action === 'backdrop-close') {
+        if (e.target === el) { state.modal = null; render(); }
       }
     });
 
