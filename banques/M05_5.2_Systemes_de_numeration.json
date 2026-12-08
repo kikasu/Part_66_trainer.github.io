@@ -1,0 +1,222 @@
+{
+  "module": "Module 5",
+  "chapitre": "5.2 Systèmes de numération",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Que représente la base d'un système de numération ?",
+      "options": [
+        "Le nombre de chiffres différents qu'il utilise",
+        "La valeur maximale qu'il peut afficher",
+        "Le nombre de bits nécessaires pour coder un mot"
+      ],
+      "bonne_reponse_index": 0,
+      "explication": "La base correspond au nombre de chiffres ou symboles distincts utilisés (2 en binaire, 8 en octal, 10 en décimal, 16 en hexadécimal).",
+      "page": "4"
+    },
+    {
+      "id": 2,
+      "question": "Que signifie l'acronyme MSB ?",
+      "options": [
+        "Bit de poids faible (Least Significant Bit)",
+        "Bit de poids fort (Most Significant Bit)",
+        "Base standard binaire (Main Standard Base)"
+      ],
+      "bonne_reponse_index": 1,
+      "explication": "Le MSB (Most Significant Bit) est le bit de poids le plus élevé, situé le plus à gauche.",
+      "page": "4"
+    },
+    {
+      "id": 3,
+      "question": "Que signifie l'acronyme LSB ?",
+      "options": [
+        "Bit de poids fort (Most Significant Bit)",
+        "Signal logique binaire (Logic Signal Bit)",
+        "Bit de poids faible (Least Significant Bit)"
+      ],
+      "bonne_reponse_index": 2,
+      "explication": "Le LSB (Least Significant Bit) est le bit de poids le plus faible, situé le plus à droite.",
+      "page": "4"
+    },
+    {
+      "id": 4,
+      "question": "Sans tout calculer, qu'indique un LSB égal à 1 sur un nombre binaire naturel ?",
+      "options": [
+        "La valeur décimale est impaire",
+        "La valeur décimale est paire",
+        "Le nombre est égal à zéro"
+      ],
+      "bonne_reponse_index": 0,
+      "explication": "Le LSB a un poids de 2^0 = 1 : s'il vaut 1, le résultat décimal est impair ; s'il vaut 0, il est pair.",
+      "page": "5"
+    },
+    {
+      "id": 5,
+      "question": "Lors du calcul d'un nombre binaire vers le décimal par somme des poids 2^n, que font les bits à 0 ?",
+      "options": [
+        "Ils doublent le poids du bit suivant",
+        "Ils ne comptent pas dans la somme (0 x poids = 0)",
+        "Ils sont convertis en base 8"
+      ],
+      "bonne_reponse_index": 1,
+      "explication": "Seuls les bits à 1 ajoutent leur poids (2^n) à la somme décimale ; les bits à 0 n'apportent rien.",
+      "page": "5"
+    },
+    {
+      "id": 6,
+      "question": "Quels chiffres sont autorisés dans le système octal (base 8) ?",
+      "options": [
+        "De 0 à 8 uniquement",
+        "De 0 à 9 suivis de A à F",
+        "De 0 à 7 uniquement (pas de 8 ni de 9)"
+      ],
+      "bonne_reponse_index": 2,
+      "explication": "La base 8 comprend 8 chiffres (0 à 7) et ne comporte ni 8 ni 9.",
+      "page": "9"
+    },
+    {
+      "id": 7,
+      "question": "Dans quel format de transmission avionique l'octal est-il utilisé ?",
+      "options": [
+        "Le bus ARINC 429",
+        "La liaison hydraulique",
+        "Le réseau VHF analogique"
+      ],
+      "bonne_reponse_index": 0,
+      "explication": "Le système octal (0 à 7) sert notamment à coder les informations numériques au format ARINC 429.",
+      "page": "9"
+    },
+    {
+      "id": 8,
+      "question": "Quels signes indiquent respectivement un nombre binaire et un nombre hexadécimal dans le cours ?",
+      "options": [
+        "# pour le binaire et @ pour l'hexadécimal",
+        "% pour le binaire et $ pour l'hexadécimal",
+        "$ pour le binaire et % pour l'hexadécimal"
+      ],
+      "bonne_reponse_index": 1,
+      "explication": "Le signe % indique la base 2 (binaire) et le signe $ indique la base 16 (hexadécimal).",
+      "page": "5-7"
+    },
+    {
+      "id": 9,
+      "question": "Pour convertir un nombre binaire en octal, comment regroupe-t-on les bits ?",
+      "options": [
+        "Par paquets de 4 bits en partant de la gauche",
+        "Par paquets de 2 bits en partant de la droite",
+        "Par paquets de 3 bits en partant de la droite"
+      ],
+      "bonne_reponse_index": 2,
+      "explication": "Chaque chiffre octal correspond à 3 bits : on groupe par 3 bits depuis la droite (en ajoutant des 0 à gauche si besoin).",
+      "page": "11"
+    },
+    {
+      "id": 10,
+      "question": "Pour convertir un nombre binaire en hexadécimal, comment regroupe-t-on les bits ?",
+      "options": [
+        "Par paquets de 3 bits en partant de la droite",
+        "Par paquets de 4 bits en partant de la droite",
+        "Par paquets de 8 bits en partant de la gauche"
+      ],
+      "bonne_reponse_index": 1,
+      "explication": "Chaque caractère hexadécimal correspond à 4 bits : on groupe par 4 bits depuis la droite (en complétant par des 0 à gauche si besoin).",
+      "page": "9"
+    },
+    {
+      "id": 11,
+      "question": "Quelle est la valeur en décimal du nombre binaire 11101 ?",
+      "options": [
+        "29",
+        "27",
+        "31"
+      ],
+      "bonne_reponse_index": 0,
+      "explication": "11101 en binaire = 16 + 8 + 4 + 0 + 1 = 29 en décimal.",
+      "page": "5"
+    },
+    {
+      "id": 12,
+      "question": "Quelle est la valeur en décimal du nombre binaire 10010001 ?",
+      "options": [
+        "145",
+        "137",
+        "153"
+      ],
+      "bonne_reponse_index": 0,
+      "explication": "10010001 en binaire = 128 + 16 + 1 = 145 en décimal.",
+      "page": "5"
+    },
+    {
+      "id": 13,
+      "question": "Quelle est la valeur en décimal du nombre binaire 1100111 ?",
+      "options": [
+        "99",
+        "111",
+        "103"
+      ],
+      "bonne_reponse_index": 2,
+      "explication": "1100111 en binaire = 64 + 32 + 4 + 2 + 1 = 103 en décimal.",
+      "page": "5"
+    },
+    {
+      "id": 14,
+      "question": "Quelle est la valeur en octal du nombre binaire 11101 ?",
+      "options": [
+        "35",
+        "33",
+        "53"
+      ],
+      "bonne_reponse_index": 0,
+      "explication": "En groupant par 3 bits depuis la droite (011 101), on obtient 3 et 5, soit 35 en octal.",
+      "page": "11"
+    },
+    {
+      "id": 15,
+      "question": "Quelle est la valeur en octal du nombre binaire 10010001 ?",
+      "options": [
+        "211",
+        "221",
+        "241"
+      ],
+      "bonne_reponse_index": 1,
+      "explication": "En groupant par 3 bits depuis la droite (010 010 001), on obtient 2, 2 et 1, soit 221 en octal.",
+      "page": "11"
+    },
+    {
+      "id": 16,
+      "question": "Quelle est la valeur en octal du nombre binaire 1100111 ?",
+      "options": [
+        "137",
+        "167",
+        "147"
+      ],
+      "bonne_reponse_index": 2,
+      "explication": "En groupant par 3 bits depuis la droite (001 100 111), on obtient 1, 4 et 7, soit 147 en octal.",
+      "page": "11"
+    },
+    {
+      "id": 17,
+      "question": "Quelle est la valeur en hexadécimal du nombre binaire 11101 ?",
+      "options": [
+        "1B",
+        "2D",
+        "1D"
+      ],
+      "bonne_reponse_index": 2,
+      "explication": "En groupant par 4 bits depuis la droite (0001 1101), on obtient 1 et 13 (D), soit 1D en hexadécimal.",
+      "page": "9"
+    },
+    {
+      "id": 18,
+      "question": "Quelle est la valeur en hexadécimal du nombre binaire 10010001 ?",
+      "options": [
+        "81",
+        "91",
+        "A1"
+      ],
+      "bonne_reponse_index": 1,
+      "explication": "En groupant par 4 bits depuis la droite (1001 0001), on obtient 9 et 1, soit 91 en hexadécimal.",
+      "page": "9"
+    }
+  ]
+}
