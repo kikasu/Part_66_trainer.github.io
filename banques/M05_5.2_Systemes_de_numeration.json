@@ -54,9 +54,9 @@
       "id": 5,
       "question": "Lors du calcul d'un nombre binaire vers le décimal par somme des poids 2^n, que font les bits à 0 ?",
       "options": [
-        "Ils doublent le poids du bit suivant",
-        "Ils ne comptent pas dans la somme (0 x poids = 0)",
-        "Ils sont convertis en base 8"
+        "Ils doublent le poids du bit qui les suit",
+        "Ils ne comptent pas dans la somme finale",
+        "Ils sont convertis en chiffres de base 8"
       ],
       "bonne_reponse_index": 1,
       "explication": "Seuls les bits à 1 ajoutent leur poids (2^n) à la somme décimale ; les bits à 0 n'apportent rien.",
@@ -66,9 +66,9 @@
       "id": 6,
       "question": "Quels chiffres sont autorisés dans le système octal (base 8) ?",
       "options": [
-        "De 0 à 8 uniquement",
-        "De 0 à 9 suivis de A à F",
-        "De 0 à 7 uniquement (pas de 8 ni de 9)"
+        "Les chiffres de 0 à 8 inclus en base 8",
+        "Les chiffres de 0 à 9 suivis de A à F",
+        "Les chiffres de 0 à 7 sans le 8 ni le 9"
       ],
       "bonne_reponse_index": 2,
       "explication": "La base 8 comprend 8 chiffres (0 à 7) et ne comporte ni 8 ni 9.",
